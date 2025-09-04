@@ -1,0 +1,25 @@
+{
+	"name": "gaman-starter",
+	"version": "0.0.1",
+	"main": "dist/index.js",
+	"type": "module",
+	"scripts": {
+		"dev": "gaman dev",
+		"build": "gaman build",
+		"start": "gaman start",
+		"gaman:update": "pnpm up @gaman/core@latest @gaman/common@latest @gaman/cli@latest && pnpm build"
+	},
+	"keywords": [],
+	"author": "",
+	"description": "",
+	"dependencies": {
+		"@gaman/cli": "^1.0.20",
+		"@gaman/common": "^1.1.5",
+		"@gaman/core": "^1.1.7",
+		"@prisma/client": "^6.15.0"
+	},
+	"devDependencies": {
+		"@types/node": "^24.3.0",
+		"prisma": "^6.15.0"
+	}
+}
